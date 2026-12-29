@@ -1,0 +1,55 @@
+#ezxsave-badge {
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+  z-index: 2147483647;
+  color: #1DA1F2;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.ezxsave-dl-btn {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-self: center;
+  align-items: center;
+  gap: 4px;
+  height: 34px;
+  margin: 0;
+  padding: 0 8px;
+  background: transparent;
+  color: #71767b;
+  border: 0;
+  border-radius: 9999px;
+  font: 13px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s;
+}
+
+.ezxsave-dl-btn:hover,
+.ezxsave-dl-btn:disabled {
+  color: #1d9bf0;
+}
+
+.ezxsave-dl-btn:hover {
+  background: rgba(29, 155, 240, 0.1);
+}
+
+.ezxsave-dl-btn:focus-visible {
+  outline: 2px solid #1d9bf0;
+}
+
+.ezxsave-dl-btn:disabled {
+  cursor: default;
+}
+
+.ezxsave-dl-btn span:empty {
+  display: none;
+}

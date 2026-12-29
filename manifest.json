@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "ezXSave",
+  "version": "2.1.0",
+  "description": "Download X (Twitter) videos as MP4 and GIFs as real GIF files, right from the post",
+  "minimum_chrome_version": "111",
+  "permissions": [
+    "downloads",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://video.twimg.com/*"
+  ],
+  "background": {
+    "service_worker": "js/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "js/content.js"
+      ],
+      "css": [
+        "css/style.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "js/inject.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

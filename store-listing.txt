@@ -1,0 +1,34 @@
+CHROME WEB STORE LISTING - ezXSave 2.1.0
+
+[Summary]
+Download X (Twitter) videos as MP4 and GIFs as real GIF files, right from the post
+
+[Description]
+Save videos and GIFs from X (Twitter) with one click.
+
+- The download button sits next to Share and never covers the video
+- Videos are saved as MP4 in the best available quality
+- GIFs are saved as real .gif files at their original speed
+- Posts with several videos are saved in one go
+- Files are named username_postID automatically
+
+Everything runs in your browser. No sign-up, no third-party servers, no tracking.
+
+New in 2.1.0
+- Fixed downloads that stopped working after a change on X
+- GIFs are now saved as GIF instead of MP4
+- Moved the button off the video
+
+Live broadcasts and their replays cannot be saved. Only save content you have the right to use. ezXSave is not affiliated with X Corp.
+
+[Single purpose]
+Save videos and GIFs from X posts to the user's computer.
+
+[Permission justification]
+downloads: Saves the MP4 or GIF file the user clicked.
+offscreen: Converts X's MP4 "GIFs" to GIF files in a hidden page inside the browser.
+Host permission (https://video.twimg.com/*): Loads the source file of a GIF post for conversion.
+Content scripts (https://x.com/*, https://twitter.com/*): Find videos in posts and add the download button.
+
+[Remote code]
+No. All code is included in the package.
