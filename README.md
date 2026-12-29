@@ -18,9 +18,9 @@ A Chrome extension that saves X (Twitter) videos as MP4 and GIFs as real GIF fil
 
 ## Install
 
-1. Download this repository and unzip it.
+1. Download the ZIP from the [latest release](https://github.com/Protocol314/ezXSave/releases/latest) and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and select the folder.
+3. Click **Load unpacked** and select the unzipped folder.
 4. Refresh any open X tabs.
 
 Requires Chrome 111 or later, or another browser based on it, such as Edge or Whale.
